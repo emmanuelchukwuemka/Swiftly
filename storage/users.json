@@ -1,0 +1,20 @@
+[
+    {
+        "id": "u_admin",
+        "role": "admin",
+        "name": "Admin",
+        "email": "admin@swiftlyresolve.test",
+        "password_hash": "$2y$10$2MCWe1GkCm.eRi.mUvJ62O7K4l7VzQeWnqCS6C3euYO4smuRz3eTO",
+        "active": true,
+        "created_at": "2026-03-27T20:42:49+01:00"
+    },
+    {
+        "id": "u_user",
+        "role": "user",
+        "name": "Demo User",
+        "email": "user@swiftlyresolve.test",
+        "password_hash": "$2y$10$0YuUnyvwld9Y0GO8zAzPFu3egatEQICX3PxcAP6rW0FJETEmCVRUO",
+        "active": true,
+        "created_at": "2026-03-27T20:42:49+01:00"
+    }
+]
